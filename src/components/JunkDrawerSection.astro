@@ -4,7 +4,7 @@ import Button from "./Button.astro";
 
 <section class="etc-section section">
   <div class="u-container">
-    <div class="etc-video-wrapper">
+    <!-- <div class="etc-video-wrapper">
       <iframe
         class="etc-video"
         width="585"
@@ -16,16 +16,29 @@ import Button from "./Button.astro";
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen
       ></iframe>
-    </div>
+    </div> -->
 
-    <!-- <div class="etc-layout">
+    <div class="etc-layout">
       <div class="etc-flyer">
-        <img
+        <div class="etc-video-wrapper">
+          <iframe
+            class="etc-video"
+            width="585"
+            height="1040"
+            src="https://www.youtube.com/embed/IdD9qgnZMfY"
+            title="BDarkness2027 teaser"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <!-- <img
           class="etc-flyer-img"
           src="flyer_v2.2.jpg"
           srcset="flyer_v2.2.jpg 1x, flyer_v2.2@2x.jpg 2x"
           loading="lazy"
-        />
+        /> -->
       </div>
       <div class="etc-playlist">
         <iframe
@@ -38,10 +51,26 @@ import Button from "./Button.astro";
           frameBorder="0"
           allowfullscreen=""
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"></iframe>
+          loading="lazy"
+        ></iframe>
       </div>
     </div>
     <div class="etc-mobile-layout">
+      <div class="etc-video-wrapper">
+        <iframe
+          class="etc-video"
+          width="585"
+          height="1040"
+          src="https://www.youtube.com/embed/IdD9qgnZMfY"
+          title="BDarkness2027 teaser"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!--
       <Button href="flyer_v2.2@2x.jpg">View flyer</Button>
       <iframe
         class="etc-mobile-playlist-iframe"
@@ -53,8 +82,9 @@ import Button from "./Button.astro";
         frameBorder="0"
         allowfullscreen=""
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-        loading="lazy"></iframe>
-    </div> -->
+        loading="lazy"
+      ></iframe> -->
+    </div>
   </div>
 </section>
 
