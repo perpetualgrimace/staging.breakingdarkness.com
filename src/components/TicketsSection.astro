@@ -3,7 +3,7 @@ import Button from "./Button.astro";
 import Card from "./Card.astro";
 import SponsorCard from "./SponsorCard.astro";
 
-const ticketLink = "https://www.tickettailor.com/events/breakingdarknessproductions/2547856";
+const ticketLink = "https://www.tickettailor.com/events/breakingdarkness/2547856";
 ---
 
 <section id="tickets" class="tickets-section section">
@@ -11,6 +11,16 @@ const ticketLink = "https://www.tickettailor.com/events/breakingdarknessproducti
     <h2 class="section-heading u-font-xl">2027 Tickets & Add-Ons</h2>
     <div class="tickets-layout">
       <Button href={ticketLink} subtext="Limited edition">
+        Early Entry VIP Ticket
+      </Button>
+      <Button href={ticketLink} subtext="50% off door price until Feb 1">
+        {" "}
+        Early Bird Advanced Ticket{" "}
+      </Button>
+      <Button href={ticketLink} subtext="55% off door price">
+        4 Pack Ticket
+      </Button>
+      <!-- <Button href={ticketLink} subtext="Limited edition">
         Early Admission Ticket + Swag Bag
       </Button>
       <Button href={ticketLink} subtext="20% Off — Door pricing">
@@ -19,30 +29,30 @@ const ticketLink = "https://www.tickettailor.com/events/breakingdarknessproducti
       </Button>
       <Button href={ticketLink} subtext="20% off — Advanced Ticket">
         4 pack advanced ticket
-      </Button>
+      </Button> -->
     </div>
     <ul class="addon-deck u-list-reset">
       <Card
-        heading="Festival Shirt"
-        imgHref="add-ons/shirt-1.png"
+        heading="Heavy Worship Black Shirt"
+        imgHref="add-ons/shirt-hw-black.jpg"
         caption="($18 PLUS TAX)"
         buttonUrl={ticketLink}
       />
       <Card
-        heading="Heavy Worship Shirt"
-        imgHref="add-ons/shirt-2.png"
+        heading="Heavy Worship Red Shirt"
+        imgHref="add-ons/shirt-hw-red.jpg"
         caption="($20 PLUS TAX)"
         buttonUrl={ticketLink}
       />
-      <Card
+      <!-- <Card
         heading="Poster Kit"
         imgHref="add-ons/poster-kit.jpg"
         caption="($12 PLUS TAX)"
         buttonUrl={ticketLink}
-      />
+      /> -->
       <Card
         heading="Souvenir Lanyard"
-        imgHref="add-ons/lanyard.jpg"
+        imgHref="add-ons/lanyard_v2.jpg"
         caption="($8 PLUS TAX)"
         buttonUrl={ticketLink}
       />
@@ -93,7 +103,15 @@ const ticketLink = "https://www.tickettailor.com/events/breakingdarknessproducti
     flex: 1 0 auto;
     text-align: center;
   }
-  @media (min-width: 500px) {
+
+  @media (min-width: 630px) {
+    .addon-deck .card {
+      max-width: calc(33.333% - 1rem);
+    }
+  }
+
+  /* 4 up */
+  /*@media (min-width: 500px) {
     .addon-deck .card {
       max-width: calc(50% - 1rem);
     }
@@ -102,7 +120,7 @@ const ticketLink = "https://www.tickettailor.com/events/breakingdarknessproducti
     .addon-deck .card {
       max-width: calc(25% - 1rem);
     }
-  }
+  }*/
   .addon-deck .card:first-of-type {
     flex: 1 1 auto;
   }
