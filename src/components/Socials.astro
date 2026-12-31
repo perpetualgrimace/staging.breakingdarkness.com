@@ -2,6 +2,8 @@
 import FacebookIcon from "../components/icons/FacebookIcon.astro";
 import InstagramIcon from "../components/icons/InstagramIcon.astro";
 import SpotifyIcon from "../components/icons/SpotifyIcon.astro";
+
+import { festYear, playlistLink } from "../utils/consts.js";
 ---
 
 <ul class="socials u-list-reset">
@@ -24,12 +26,8 @@ import SpotifyIcon from "../components/icons/SpotifyIcon.astro";
     </a>
   </li>
   <li class="socials-item">
-    <a
-      class="socials-link u-font-sm"
-      href="https://open.spotify.com/playlist/4JEmEpT6PPyAW6jPARE6mO?si=hLBhAgmARRaOuOdJItLGfQ"
-      target="_blank"
-    >
-      <SpotifyIcon /> 2026 artist playlist
+    <a class="socials-link u-font-sm" href={playlistLink} target="_blank">
+      <SpotifyIcon /> {festYear} artist playlist
     </a>
   </li>
 </ul>

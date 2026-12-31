@@ -1,11 +1,13 @@
 ---
 import Card from "./Card.astro";
 import HeadlinerCard from "./HeadlinerCard.astro";
+
+import { festYear } from "../utils/consts.js";
 ---
 
 <section id="lineup" class="lineup-section section">
   <div class="u-container">
-    <h2 class="section-heading u-font-xl">2027 Festival Lineup</h2>
+    <h2 class="section-heading u-font-xl">{festYear} Festival Lineup</h2>
     <ul class="lineup-deck u-list-reset">
       <HeadlinerCard
         heading="Heal The Hurt"

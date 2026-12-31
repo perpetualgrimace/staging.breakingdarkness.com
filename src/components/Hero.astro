@@ -1,6 +1,8 @@
 ---
 import Button from "../components/Button.astro";
 import Socials from "../components/Socials.astro";
+
+import { donateLink } from "../utils/consts.js";
 ---
 
 <header class="hero" role="banner">
@@ -64,10 +66,7 @@ import Socials from "../components/Socials.astro";
           Make a tax deductable charitable donation to help cover the costs of the festival
         </p>
 
-        <Button
-          href="https://givebutter.com/2027-breaking-darkness-music-festival-campaign-xhncgj"
-          secondary
-        >
+        <Button href={donateLink} secondary>
           Donate
         </Button>
       </div>

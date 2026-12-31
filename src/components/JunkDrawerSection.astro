@@ -1,10 +1,7 @@
 ---
 import Button from "./Button.astro";
 
-const playlistLink =
-  "https://open.spotify.com/embed/playlist/45xCeI45IqhhpDQoNuQdmy?utm_source=generator";
-const teaserLink = "https://www.youtube.com/embed/IdD9qgnZMfY";
-const flyerSrc = "flyer_v3";
+import { flyerSrc, playlistEmbedLink, teaserLink } from "../utils/consts.js";
 ---
 
 <section class="etc-section section">
@@ -15,7 +12,7 @@ const flyerSrc = "flyer_v3";
         width="585"
         height="1040"
         src={teaserLink}
-        title="BDarkness2027 teaser"
+        title="Breaking Darkness teaser"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
@@ -31,7 +28,7 @@ const flyerSrc = "flyer_v3";
             width="585"
             height="1040"
             src={teaserLink}
-            title="BDarkness2027 teaser"
+            title="Breaking Darkness teaser"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin"
@@ -50,7 +47,7 @@ const flyerSrc = "flyer_v3";
           class="etc-playlist-iframe"
           data-testid="embed-iframe"
           style="border-radius:12px"
-          src={playlistLink}
+          src={playlistEmbedLink}
           width="100%"
           height="352"
           frameBorder="0"
@@ -67,7 +64,7 @@ const flyerSrc = "flyer_v3";
           width="585"
           height="1040"
           src={teaserLink}
-          title="BDarkness2027 teaser"
+          title="Breaking Darkness teaser"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin"
@@ -80,7 +77,7 @@ const flyerSrc = "flyer_v3";
         class="etc-mobile-playlist-iframe"
         data-testid="embed-iframe"
         style="border-radius:12px"
-        src={playlistLink}
+        src={playlistEmbedLink}
         width="100%"
         height="180"
         frameBorder="0"

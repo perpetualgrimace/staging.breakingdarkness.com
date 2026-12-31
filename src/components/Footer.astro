@@ -1,6 +1,8 @@
 ---
 import NavLinks from "../components/NavLinks.astro";
 import Socials from "../components/Socials.astro";
+
+import { currYear } from "../utils/consts.js";
 ---
 
 <footer class="footer">
@@ -20,8 +22,11 @@ import Socials from "../components/Socials.astro";
   <div class="footer-colophon" role="contentinfo">
     <p class="u-font-md">Promoting unity, fellowship, hope and redemption.</p>
     <p class="u-font-sm">
-      © 2024-2026 Breaking Darkness Music Festival. Website by
-      <a href="https://jamesferrell.me" target="_blank">James Ferrell</a>.
+      © 2024-{currYear} Breaking Darkness Music Festival. Website by
+      <a href="https://jamesferrell.me" target="_blank">
+        James Ferrell
+      </a>
+      .
     </p>
   </div>
 

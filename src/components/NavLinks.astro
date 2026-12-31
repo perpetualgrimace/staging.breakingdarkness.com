@@ -1,5 +1,7 @@
 ---
 import Button from "./Button.astro";
+
+import { festYear } from "../utils/consts.js";
 ---
 
 <ul class="nav-links u-list-reset u-font-md">
@@ -8,12 +10,12 @@ import Button from "./Button.astro";
   </li>
   <li class="nav-item">
     <a class="nav-link" href="#lineup">
-      2027 Lineup
+      {festYear} Lineup
     </a>
   </li>
   <!-- <li class="nav-item">
     <a class="nav-link" href="#donors">
-      2027 Donors
+      {festYear} Donors
     </a>
   </li> -->
   <li class="nav-item">
