@@ -1,5 +1,10 @@
 ---
 import Button from "./Button.astro";
+
+const playlistLink =
+  "https://open.spotify.com/embed/playlist/45xCeI45IqhhpDQoNuQdmy?utm_source=generator";
+const teaserLink = "https://www.youtube.com/embed/IdD9qgnZMfY";
+const flyerSrc = "flyer_v3";
 ---
 
 <section class="etc-section section">
@@ -9,7 +14,7 @@ import Button from "./Button.astro";
         class="etc-video"
         width="585"
         height="1040"
-        src="https://www.youtube.com/embed/IdD9qgnZMfY"
+        src={teaserLink}
         title="BDarkness2027 teaser"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -20,32 +25,32 @@ import Button from "./Button.astro";
 
     <div class="etc-layout">
       <div class="etc-flyer">
-        <div class="etc-video-wrapper">
+        <!-- <div class="etc-video-wrapper">
           <iframe
             class="etc-video"
             width="585"
             height="1040"
-            src="https://www.youtube.com/embed/IdD9qgnZMfY"
+            src={teaserLink}
             title="BDarkness2027 teaser"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen
           ></iframe>
-        </div>
-        <!-- <img
+        </div> -->
+        <img
           class="etc-flyer-img"
-          src="flyer_v2.2.jpg"
-          srcset="flyer_v2.2.jpg 1x, flyer_v2.2@2x.jpg 2x"
+          src={`${flyerSrc}.jpg`}
+          srcset={`${flyerSrc}.jpg 1x, ${flyerSrc}@2x.jpg 2x`}
           loading="lazy"
-        /> -->
+        />
       </div>
       <div class="etc-playlist">
         <iframe
           class="etc-playlist-iframe"
           data-testid="embed-iframe"
           style="border-radius:12px"
-          src="https://open.spotify.com/embed/playlist/45xCeI45IqhhpDQoNuQdmy?utm_source=generator"
+          src={playlistLink}
           width="100%"
           height="352"
           frameBorder="0"
@@ -56,34 +61,33 @@ import Button from "./Button.astro";
       </div>
     </div>
     <div class="etc-mobile-layout">
-      <div class="etc-video-wrapper">
+      <!-- <div class="etc-video-wrapper">
         <iframe
           class="etc-video"
           width="585"
           height="1040"
-          src="https://www.youtube.com/embed/IdD9qgnZMfY"
+          src={teaserLink}
           title="BDarkness2027 teaser"
           frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
         ></iframe>
-      </div>
+      </div> -->
 
-      <!--
-      <Button href="flyer_v2.2@2x.jpg">View flyer</Button>
+      <Button href={`${flyerSrc}@2x.jpg`}>View flyer</Button>
       <iframe
         class="etc-mobile-playlist-iframe"
         data-testid="embed-iframe"
         style="border-radius:12px"
-        src="https://open.spotify.com/embed/playlist/4JEmEpT6PPyAW6jPARE6mO?utm_source=generator"
+        src={playlistLink}
         width="100%"
         height="180"
         frameBorder="0"
         allowfullscreen=""
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
         loading="lazy"
-      ></iframe> -->
+      ></iframe>
     </div>
   </div>
 </section>

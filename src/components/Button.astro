@@ -1,8 +1,12 @@
 ---
-const { href, subtext } = Astro.props;
+const { href, subtext, secondary } = Astro.props;
 ---
 
-<a class="button" href={href} target={href.indexOf("#") != 0 ? "_blank" : null}>
+<a
+  class={secondary ? "button button-secondary" : "button"}
+  href={href}
+  target={href.indexOf("#") != 0 ? "_blank" : null}
+>
   <slot />
   {subtext ? <span class="button-subtext u-font-md">({subtext})</span> : null}
 </a>
@@ -38,5 +42,11 @@ const { href, subtext } = Astro.props;
 
   .button-subtext {
     font-weight: var(--default-weight);
+  }
+
+  .button-secondary {
+    --accent: var(--accent-secondary);
+    --accent-bright: var(--accent-secondary-bright);
+    --accent-glow: var(--accent-secondary-glow);
   }
 </style>
